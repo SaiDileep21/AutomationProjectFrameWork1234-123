@@ -15,5 +15,9 @@ public class ContactTest {
 	public void editContact() {
 		System.out.println("contact is edited ");
 	}
+	@Test
+	public void deleteContact() {
+		System.out.println("execute delete contact");
+	}
 
 }
